@@ -32,9 +32,12 @@ Formats: VST3 / AU / Standalone (JUCE 8.0.10).
 Minimum macOS: Intel 10.13 or later / Apple Silicon 11 or later
 (deployment target 10.13, verified with vtool after a Mac build).
 
-Status: v1.0.0 source implemented and Linux-checked locally.
-The Mac build has NOT been run yet; it starts on a separate
-instruction. See SPEC.md and PROGRESS.md.
+Status: v1.0.0 Mac build succeeded on GitHub Actions
+(2026-12-14, Run #1: https://github.com/keiso2026/revicomp-ds-plugin/actions/runs/49283742791 ).
+Artifact: ReviCompDS-macOS (12.6 MB). Minimum macOS verified with
+vtool for VST3 / AU / Standalone: Intel 10.13 / Apple Silicon 11.0.
+DAW check by the user is still pending.
+See SPEC.md and PROGRESS.md.
 
 ## インストール（Macビルド後）
 

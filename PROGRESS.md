@@ -1,11 +1,11 @@
 # ReviComp DS - Progress
 
 Date: 2026-12-14
-Status: v1.0.0 source implemented locally and Linux-verified;
+Status: v1.0.0 Mac build succeeded on GitHub Actions on
+2026-12-14 (Run #1, see "Mac build" section at the end).
 GUI layout revised 2026-12-14 (see below).
-The Mac build has NOT started. Nothing has been pushed/uploaded to
-GitHub. Both wait for a separate user instruction
-("ビルドは指示があるまで待って").
+Repository: https://github.com/keiso2026/revicomp-ds-plugin
+DAW check by the user is still pending.
 
 ## What was implemented (per approved SPEC v0.1, all ★ decisions)
 - Name ReviComp DS, code RCDS, vendor keiso, manufacturer Keis,
@@ -162,11 +162,19 @@ version bump):
   capture because no audio is running in the harness (GR = 0);
   its fill is driven by the same timer value as before.
 
-## Not done (awaiting separate user instruction)
-- Mac build (GitHub Actions) - NOT started.
-- GitHub repository creation / push - NOT done. (The README
-  Automator folder-action section added locally on 2026-12-11
-  rides with that first upload.)
-- DAW check by the user - still required after a Mac build.
-- macOS minos unverified (no Mac build run); distortion aliasing
-  with vs without oversampling still not separately measured.
+## Mac build (2026-12-14, user instruction "ビルドして")
+- Repository keiso2026/revicomp-ds-plugin created (Public) and the
+  14 upload-target files pushed to main via the signed-in browser.
+  The README Automator folder-action section rode with this first
+  upload.
+- GitHub Actions "Build macOS plugin" Run #1 succeeded:
+  https://github.com/keiso2026/revicomp-ds-plugin/actions/runs/49283742791
+- Artifact: ReviCompDS-macOS, 12.6 MB.
+- vtool minos, all three binaries (VST3 / Standalone / AU):
+  Intel (x86_64) 10.13 / Apple Silicon (arm64) 11.0. No empty or
+  unparseable values.
+- This documentation update rides with a follow-up push; the run
+  that produces the delivered artifact is verified the same way.
+- DAW check by the user - still required.
+- Distortion aliasing with vs without oversampling still not
+  separately measured.
